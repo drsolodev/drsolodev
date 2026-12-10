@@ -12,7 +12,7 @@
   Computer Engineering @ UEMG · Brazil 🇧🇷
 </p>
 
-<a href="https://miguel-eduardo.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Enter_the_lab-DC143C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://migueleduardo.dev"><img src="https://img.shields.io/badge/Portfolio-Enter_the_lab-DC143C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/migueledu303/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=DC143C" alt="LinkedIn" /></a>
 
 <br><br>
