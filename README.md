@@ -13,7 +13,7 @@
 </p>
 
 <a href="https://migueleduardo.dev"><img src="https://img.shields.io/badge/Portfolio-Enter_the_lab-DC143C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/migueledu303/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=DC143C" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/migueleduardodev/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=DC143C" alt="LinkedIn" /></a>
 
 <br><br>
 
@@ -100,7 +100,7 @@ The lab is currently **open to Full Stack opportunities** — no hazmat suit req
 
 <h3>📡 Open a transmission</h3>
 
-<a href="https://www.linkedin.com/in/migueledu303/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=DC143C" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/migueleduardodev/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=DC143C" alt="LinkedIn" /></a>
 <a href="https://bsky.app/profile/doctorsolo.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0A0A0A?style=for-the-badge&logo=bluesky&logoColor=DC143C" alt="Bluesky" /></a>
 <a href="https://discord.com/users/534808726570270731/"><img src="https://img.shields.io/badge/Discord-0A0A0A?style=for-the-badge&logo=discord&logoColor=DC143C" alt="Discord" /></a>
 <a href="https://dr-solo.itch.io/"><img src="https://img.shields.io/badge/itch.io-0A0A0A?style=for-the-badge&logo=itchdotio&logoColor=DC143C" alt="itch.io" /></a>
